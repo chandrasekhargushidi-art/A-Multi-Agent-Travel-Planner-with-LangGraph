@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TripMate AI | Travel Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="page-bg">
+        <div class="gradient-circle circle-1"></div>
+        <div class="gradient-circle circle-2"></div>
+    </div>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    <span>✈</span>
+                </div>
+
+                <div class="brand-info">
+                    <h2>TripMate<span>.</span></h2>
+                    <p>AI TRAVEL INTELLIGENCE</p>
+                </div>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="sidebar-label">WORKSPACE</div>
+
+            <nav class="sidebar-nav">
+
+                <div class="nav-item active">
+                    <span class="nav-icon">⌂</span>
+                    <span>Travel Planner</span>
+                    <span class="nav-indicator"></span>
+                </div>
+
+                <div class="nav-item">
+                    <span class="nav-icon">✧</span>
+                    <span>AI Assistant</span>
+                </div>
+
+                <div class="nav-item">
+                    <span class="nav-icon">◎</span>
+                    <span>Explore Destinations</span>
+                </div>
+
+            </nav>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="sidebar-label">YOUR TRAVEL WORKFLOW</div>
+
+            <div class="workflow-list">
+
+                <div class="workflow-item">
+                    <span class="workflow-number">01</span>
+                    <div>
+                        <h4>Destination</h4>
+                        <p>Choose your destination</p>
+                    </div>
+                </div>
+
+                <div class="workflow-item">
+                    <span class="workflow-number">02</span>
+                    <div>
+                        <h4>Research</h4>
+                        <p>Explore flights and hotels</p>
+                    </div>
+                </div>
+
+                <div class="workflow-item">
+                    <span class="workflow-number">03</span>
+                    <div>
+                        <h4>Itinerary</h4>
+                        <p>Generate your travel plan</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="sidebar-spacer"></div>
+
+            <div class="sidebar-bottom-card">
+                <div class="sidebar-card-icon">✦</div>
+                <h4>Powered by AI</h4>
+                <p>Your intelligent travel companion, powered by multi-agent AI.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="footer-status-dot"></span>
+                All systems operational
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-separator">/</span>
+                    <strong>Travel Planner</strong>
+                </div>
+
+                <div class="topbar-right">
+                    <div class="system-status">
+                        <span class="status-dot"></span>
+                        System Online
+                    </div>
+
+                    <div class="user-avatar">TM</div>
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT CONTAINER -->
+            <div class="content-container">
+
+                <!-- HERO SECTION -->
+                <section class="hero-section">
+
+                    <div class="hero-content">
+
+                        <div class="hero-badge">
+                            <span class="sparkle">✦</span>
+                            INTELLIGENT TRAVEL PLANNING
+                        </div>
+
+                        <h1>
+                            Your next adventure<br>
+                            starts <span>here.</span>
+                        </h1>
+
+                        <p>
+                            Tell us where you want to go. Our AI agents will
+                            research flights, discover hotels, and build
+                            a complete travel itinerary for you.
+                        </p>
+
+                    </div>
+
+                    <div class="hero-decoration">
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="hero-plane">✈</div>
+                        <div class="hero-decoration-text">
+                            <span>EXPLORE</span>
+                            <strong>WITHOUT LIMITS</strong>
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!-- PLANNER CARD -->
+                <section class="planner-card">
+
+                    <div class="card-header">
+
+                        <div class="section-heading">
+                            <div class="section-icon">⌖</div>
+
+                            <div>
+                                <h2>Plan your journey</h2>
+                                <p>Where would you like to travel next?</p>
+                            </div>
+                        </div>
+
+                        <div class="status-pill">
+                            <span class="status-dot"></span>
+                            AI Ready
+                        </div>
+
+                    </div>
+
+
+                    <!-- INPUT AREA -->
+                    <div class="input-wrapper">
+
+                        <label for="userInput" class="input-label">
+                            DESCRIBE YOUR DREAM TRIP
+                        </label>
+
+                        <div class="input-area">
+
+                            <textarea
+                                id="userInput"
+                                placeholder="Example: Plan a 7-day Japan trip from Bangladesh under 2 lakhs, including flights, hotels, food and sightseeing..."
+                            ></textarea>
+
+                            <button
+                                type="button"
+                                id="sendBtn"
+                                onclick="sendMessage()"
+                            >
+                                <span id="btnText">
+                                    Generate Plan
+                                </span>
+
+                                <span id="btnLoader" class="loader hidden"></span>
+
+                                <span class="button-arrow">→</span>
+                            </button>
+
+                        </div>
+
+                        <div class="input-footer">
+                            <span>✦ AI-powered travel research</span>
+                            <span>Be as specific as you like</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- QUICK PROMPTS -->
+                    <div class="quick-prompt-section">
+
+                        <div class="quick-prompt-heading">
+                            <span>NEED INSPIRATION?</span>
+                            <span class="prompt-subtitle">Try a suggested destination</span>
+                        </div>
+
+                        <div class="quick-prompts">
+
+                            <button
+                                type="button"
+                                onclick="setPrompt('Plan a complete 7 days Japan trip from Bangladesh including flights, hotels and sightseeing under 2 lakhs.')"
+                            >
+                                <span class="prompt-emoji">🇯🇵</span>
+                                <span>Japan Trip</span>
+                                <span class="prompt-arrow">↗</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                onclick="setPrompt('Plan a 5 days Dubai trip from Dhaka with flights, hotels and sightseeing.')"
+                            >
+                                <span class="prompt-emoji">🏙️</span>
+                                <span>Dubai Trip</span>
+                                <span class="prompt-arrow">↗</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                onclick="setPrompt('Plan a 7 days Thailand trip from Bangladesh with budget hotels and sightseeing.')"
+                            >
+                                <span class="prompt-emoji">🏝️</span>
+                                <span>Thailand Trip</span>
+                                <span class="prompt-arrow">↗</span>
+                            </button>
+
+                            <button
+                                type="button"
+                                onclick="setPrompt('Give me all country flight info.')"
+                            >
+                                <span class="prompt-emoji">🌍</span>
+                                <span>Global Flights</span>
+                                <span class="prompt-arrow">↗</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- RESULT SECTION -->
+                <section id="resultSection" class="result-section hidden">
+
+                    <div class="result-header">
+
+                        <div class="result-heading">
+                            <div class="result-icon">✦</div>
+
+                            <div>
+                                <span class="result-eyebrow">YOUR PERSONALIZED ITINERARY</span>
+                                <h2>Your AI Travel Plan</h2>
+                                <p id="threadInfo">Thread ID: -</p>
+                            </div>
+                        </div>
+
+                        <div class="result-actions">
+
+                            <button
+                                type="button"
+                                class="copy-btn"
+                                onclick="copyResult()"
+                            >
+                                <span>▣</span>
+                                Copy
+                            </button>
+
+                            <button
+                                type="button"
+                                class="download-btn"
+                                onclick="downloadPDF()"
+                            >
+                                <span>↓</span>
+                                Download PDF
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PDF CONTENT -->
+                    <div id="pdfContent" class="pdf-content">
+
+                        <h1 class="pdf-title">AI Travel Plan</h1>
+
+                        <div id="resultBox" class="result-box"></div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ERROR MESSAGE -->
+                <section id="errorBox" class="error-box hidden"></section>
+
+
+                <!-- FOOTER -->
+                <footer class="main-footer">
+                    <p>
+                        Crafted for explorers, powered by intelligent AI.
+                    </p>
+
+                    <span>TRIPMATE AI © 2026</span>
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- MARKDOWN RENDERER -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- PDF DOWNLOAD LIBRARY -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- EXISTING JAVASCRIPT -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
